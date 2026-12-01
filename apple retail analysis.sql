@@ -460,13 +460,6 @@ FROM monthly_sales
 ORDER BY store_id, year, month;
 
 
-
-
-
- 
-
-
-
  
 
 
